@@ -1,7 +1,7 @@
 // src/App.jsx — versione finale, con la memoria
 import { useState } from 'react'
-import TodoInput from './TodoInput'
-import TodoList from './TodoList'
+import TodoInput from './components/TodoInput'
+import TodoList from './components/TodoList'
 
 const CHIAVE = "todo-tasks"
 
